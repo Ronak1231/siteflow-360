@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SiteFlow 360 – Construction Management</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="css/app.css">
+<script>window.SF_API_URL='';</script>
+<script src="vendor/three.min.js"></script>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="vendor/motion.js"></script>
+</head><body>
+
+<div id="lg"></div>
+<div class="app"><aside class="sidebar"><div class="brand"><div class="brand-mark" id="bm"></div><div><b>SiteFlow <em>360</em></b><small>CONSTRUCTION OPS</small></div></div><div class="workspace-label">WORKSPACE</div>
+<div class="project-switch"><div class="project-avatar" id="pa">SF</div><div><b id="pn">New project</b><small id="ps">Not configured</small></div></div><nav id="nv"></nav>
+<div class="sidebar-bottom"><div class="site-status"><span class="live-dot" id="sd">●</span><div><b id="st1">Workspace</b><small id="st2">Local data</small></div></div><div class="user-chip"><div class="user-avatar" id="ua"></div><div><b id="un"></b><small id="ur"></small></div><button class="icon-btn" id="bK" title="Change my password" style="width:28px;height:28px;background:#ffffff14;border-color:#ffffff22;color:#cbd5e1"></button><button class="text-btn" id="bO" style="border:0;background:none;box-shadow:none">Sign out</button></div></div></aside>
+<main class="main"><header class="topbar"><div class="breadcrumbs" id="bc"></div><div class="top-actions"><div class="search-box" id="sb"><input id="q" placeholder="Search updates, requests, complaints…"><kbd>⌘ K</kbd></div><button class="icon-btn" id="bB" title="Notifications"><i id="bd"></i></button><button class="icon-btn" id="bT" title="Theme"></button><div class="top-user"><div class="user-avatar" id="ua2"></div><span id="uu"></span></div></div></header>
+<div class="page-content"><div id="pg"></div></div><footer style="border-top:1px solid var(--bd);background:var(--card);padding:12px 30px;display:flex;justify-content:space-between;color:#94a3b8;font-size:11px;flex-wrap:wrap;gap:8px"><span>© 2026 SiteFlow 360 · Construction operations workspace</span><span><i class="live-dot" style="font-style:normal">●</i> <span id="deploy-label">Desktop app · data saved on this computer</span></span></footer></main></div>
+<div id="store" hidden><div class="viewer-wrap" id="v3w"><div class="viewer-top"><div><span class="eyebrow">LIVE BUILDING MODEL</span><h3>Interactive site view</h3></div><div class="viewer-actions"><span class="live-dot">● Live model</span><button class="sm" id="bM">Mode: Realistic</button><button class="sm" id="bV">Reset view</button><button class="sm" id="bI">Interior: Off</button><button class="sm" id="bX">Exploded view</button></div></div>
+<div class="viewer-canvas"><canvas id="cv"></canvas><div class="viewer-hint"><span>Drag to rotate</span><span>Scroll to zoom</span><span>Click an apartment to inspect it</span></div></div>
+<div class="viewer-footer"><span><i class="legend-dot blue"></i>Selected apartment</span><span><i class="legend-dot grey"></i>Other apartments</span><span id="vf"></span></div></div></div>
+<div id="md"></div><div id="toasts"></div><div id="busy"></div>
+<script src="js/00-core.js"></script>
+<script src="js/05-cloud.js"></script>
+<script src="js/10-auth.js"></script>
+<script src="js/20-model.js"></script>
+<script src="js/30-design.js"></script>
+<script src="js/40-scene3d.js"></script>
+<script src="js/50-ui-kit.js"></script>
+<script src="js/60-pages.js"></script>
+<script src="js/70-actions.js"></script>
+<script src="js/80-main.js"></script>
+<script src="js/90-report.js"></script>
+<script src="js/99-boot.js"></script>
+</body></html>
